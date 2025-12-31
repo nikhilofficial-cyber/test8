@@ -1,0 +1,103 @@
+@media (max-width: 767px) {
+
+    .home-hero {
+        min-height: 85vh;
+        /* better than 50vh */
+        background-position: center top;
+    }
+
+    .home-hero h1 {
+        font-size: 2rem;
+    }
+
+    .home-hero h4 {
+        font-size: 1.1rem;
+    }
+
+    .home-hero p {
+        font-size: 0.95rem;
+    }
+
+    /* .lh-lg {
+        line-height: 1.4 !important;
+    } */
+
+    .top-img,
+    .s-hr {
+        display: block !important;
+    }
+
+    #hobbies {
+        scroll-margin-top: 60rem;
+    }
+
+    .middle-img {
+        display: none;
+    }
+
+    .border-sv {
+        border: none !important;
+    }
+
+    .img-size-1 {
+        width: 85% !important;
+        height: 35vh !important;
+    }
+
+    #head {
+        height: 60vh;
+        width: auto;
+        background: #000;
+        position: relative;
+    }
+
+    .hobby-card {
+        max-width: 25rem;
+        height: 20rem;
+    }
+    .view img {
+    width: 25rem !important;
+    height: 27rem !important;
+    }
+    /* div[id] {
+        scroll-margin-top: 50px;
+    } */
+
+    #hobbies {
+        scroll-margin-top: -190rem;
+    }
+}
+
+@media (min-width: 767px) {
+    .port {
+        height: 15rem !important;
+    }
+
+    #hobbies {
+        scroll-margin-top: 55rem;
+    }
+
+    .home-hero {
+        min-height: 90vh;
+        background-position: center;
+    }
+}
+
+@media (min-width: 1200px) {
+    /* .img-size-1 {
+        width: 55vw !important;
+        height: 55vw !important;
+    } */
+
+
+    .home-hero {
+        min-height: 100vh;
+        background-position: center;
+    }
+
+
+
+    /* #hobbies{
+        scroll-margin-bottom: -15px;
+    } */
+}
